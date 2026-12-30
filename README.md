@@ -17,9 +17,19 @@ I design and build free online tools for everyday work in India. I run [SparowTe
 
 You can start using them without an account.
 
+## Skills for your AI
+
+Free skills for ChatGPT, Google Antigravity and Claude, each with setup steps, guides and test results.
+
+| Pack | For |
+| --- | --- |
+| [Sparow Work Skill](https://github.com/dev3434patel/sparow-work-skill) | 16 skills for heavy work: agent teams, payments, cash forecast, tenders, Excel audits, reviews, research |
+| [Sparow Everyday Skill](https://github.com/dev3434patel/sparow-everyday-skill) | 10 skills for scams, contracts, refunds, hard decisions and wrong numbers |
+| [Sparow Exam Skill](https://github.com/dev3434patel/sparow-exam-skill) | 7 skills for Indian government exams |
+
 ## How I work
 
-I started as a graphic designer, and I still begin with how a thing looks and reads. I build with React, TypeScript, PHP and MySQL, and I use Claude Code as part of my daily work.
+I started as a graphic designer, and I still begin with how a thing looks and reads. I build with React, TypeScript, PHP and MySQL.
 
 ## Contact
 
