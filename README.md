@@ -24,6 +24,7 @@ Free skills for ChatGPT, Google Antigravity and Claude, each with setup steps, g
 | Pack | For |
 | --- | --- |
 | [Sparow Work Skill](https://github.com/dev3434patel/sparow-work-skill) | 16 skills for heavy work: agent teams, payments, cash forecast, tenders, Excel audits, reviews, research |
+| [Sparow App Skill](https://github.com/dev3434patel/sparow-app-skill) | 5 skills for app screens: design, missing states, themes, measured checks, a small design team |
 | [Sparow Everyday Skill](https://github.com/dev3434patel/sparow-everyday-skill) | 10 skills for scams, contracts, refunds, hard decisions and wrong numbers |
 | [Sparow Exam Skill](https://github.com/dev3434patel/sparow-exam-skill) | 7 skills for Indian government exams |
 
