@@ -31,7 +31,3 @@ Free skills for ChatGPT, Google Antigravity and Claude, each with setup steps, g
 ## How I work
 
 I started as a graphic designer, and I still begin with how a thing looks and reads. I build with React, TypeScript, PHP and MySQL.
-
-## Contact
-
-[info@sparowtech.com](mailto:info@sparowtech.com) · [LinkedIn](https://linkedin.com/in/dev-patel-designer) · [Instagram](https://instagram.com/dev_patel_34) · [Resume](https://devsresume.vercel.app/)
