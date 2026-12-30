@@ -1,10 +1,10 @@
+<a href="https://www.sparowtech.com"><img src="images/banner.webp" alt="Free tools for daily work in India: typing, invitations, QR codes, invoices and more. By Dev Patel, SparowTech." width="100%"></a>
+
 # Dev Patel
 
 I design and build free online tools for everyday work in India. I run [SparowTech](https://www.sparowtech.com) in Vadodara, Gujarat, and 16 of my tools are live.
 
 **Start here: [SparowTyping](https://sparowtyping.com)**, open-source typing practice in English, Hindi, Gujarati and more Indian languages. The typing engine inside it is a TypeScript library you can use in your own app. [Read the code](https://github.com/dev3434patel/typing-forge) or [pick a first issue](https://github.com/dev3434patel/typing-forge/issues).
-
-[![SparowTyping: a timed typing test with the on-screen keyboard showing the next key](https://raw.githubusercontent.com/dev3434patel/typing-forge/main/docs/images/readme/typing-test.jpg)](https://sparowtyping.com)
 
 ## The tools
 
@@ -27,6 +27,8 @@ Free skills for ChatGPT, Google Antigravity and Claude, each with setup steps, g
 | [Sparow App Skill](https://github.com/dev3434patel/sparow-app-skill) | 5 skills for app screens: design, missing states, themes, measured checks, a small design team |
 | [Sparow Everyday Skill](https://github.com/dev3434patel/sparow-everyday-skill) | 10 skills for scams, contracts, refunds, hard decisions and wrong numbers |
 | [Sparow Exam Skill](https://github.com/dev3434patel/sparow-exam-skill) | 7 skills for Indian government exams |
+
+<a href="https://github.com/dev3434patel/sparow-app-skill"><img src="https://raw.githubusercontent.com/dev3434patel/sparow-app-skill/main/docs/images/hero.webp" alt="Sparow App Skill: app screens people want to touch" width="100%"></a>
 
 ## How I work
 
